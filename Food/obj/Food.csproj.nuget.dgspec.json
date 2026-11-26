@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\Food\\Food.csproj": {}
+    "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\App_borne_commande\\Food\\Food.csproj": {}
   },
   "projects": {
-    "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\Food\\Food.csproj": {
+    "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\App_borne_commande\\Food\\Food.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\Food\\Food.csproj",
+        "projectUniqueName": "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\App_borne_commande\\Food\\Food.csproj",
         "projectName": "Food",
-        "projectPath": "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\Food\\Food.csproj",
+        "projectPath": "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\App_borne_commande\\Food\\Food.csproj",
         "packagesPath": "C:\\Users\\malte\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\Food\\obj\\",
+        "outputPath": "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\App_borne_commande\\Food\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\malte\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -47,6 +47,12 @@
         "net10.0-windows": {
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
+          "dependencies": {
+            "MySqlConnector": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

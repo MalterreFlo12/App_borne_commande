@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "EbTr/mE1MHY=",
+  "dgSpecHash": "MOX24HG4Bz8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\Food\\Food.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\malte\\Documents\\Cour\\2eme année\\B2\\Food\\App_borne_commande\\Food\\Food.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\malte\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\malte\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\malte\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512"
+  ],
   "logs": []
 }

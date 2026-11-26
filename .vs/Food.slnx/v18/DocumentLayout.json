@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|c:\\users\\malte\\documents\\cour\\2eme ann\u00E9e\\b2\\food\\app_borne_commande\\food\\view\\accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|solutionrelative:food\\view\\accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|c:\\users\\malte\\documents\\cour\\2eme ann\u00E9e\\b2\\food\\app_borne_commande\\food\\view\\accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|solutionrelative:food\\view\\accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|c:\\users\\malte\\documents\\cour\\2eme ann\u00E9e\\b2\\food\\app_borne_commande\\food\\controllers\\controller_articles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|solutionrelative:food\\controllers\\controller_articles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|c:\\users\\malte\\documents\\cour\\2eme ann\u00E9e\\b2\\food\\app_borne_commande\\food\\view\\articlecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|solutionrelative:food\\view\\articlecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|c:\\users\\malte\\documents\\cour\\2eme ann\u00E9e\\b2\\food\\app_borne_commande\\food\\view\\iarticlesview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|solutionrelative:food\\view\\iarticlesview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|c:\\users\\malte\\documents\\cour\\2eme ann\u00E9e\\b2\\food\\app_borne_commande\\food\\models\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|solutionrelative:food\\models\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|c:\\users\\malte\\documents\\cour\\2eme ann\u00E9e\\b2\\food\\app_borne_commande\\food\\data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483A84A7-070E-573D-3D5F-BA63BD956460}|Food\\Food.csproj|solutionrelative:food\\data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ArticleCard.cs",
+              "DocumentMoniker": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\View\\ArticleCard.cs",
+              "RelativeDocumentMoniker": "Food\\View\\ArticleCard.cs",
+              "ToolTip": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\View\\ArticleCard.cs",
+              "RelativeToolTip": "Food\\View\\ArticleCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T16:01:37.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IArticlesView.cs",
+              "DocumentMoniker": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\View\\IArticlesView.cs",
+              "RelativeDocumentMoniker": "Food\\View\\IArticlesView.cs",
+              "ToolTip": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\View\\IArticlesView.cs",
+              "RelativeToolTip": "Food\\View\\IArticlesView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T16:01:00.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Accueil.cs",
+              "DocumentMoniker": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\View\\Accueil.cs",
+              "RelativeDocumentMoniker": "Food\\View\\Accueil.cs",
+              "ToolTip": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\View\\Accueil.cs",
+              "RelativeToolTip": "Food\\View\\Accueil.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:42:27.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Controller_Articles.cs",
+              "DocumentMoniker": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\Controllers\\Controller_Articles.cs",
+              "RelativeDocumentMoniker": "Food\\Controllers\\Controller_Articles.cs",
+              "ToolTip": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\Controllers\\Controller_Articles.cs",
+              "RelativeToolTip": "Food\\Controllers\\Controller_Articles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:34:28.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Accueil.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\View\\Accueil.cs",
+              "RelativeDocumentMoniker": "Food\\View\\Accueil.cs",
+              "ToolTip": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\View\\Accueil.cs [Conception]",
+              "RelativeToolTip": "Food\\View\\Accueil.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:26:59.582Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\Models\\ArticleRepository.cs",
+              "RelativeDocumentMoniker": "Food\\Models\\ArticleRepository.cs",
+              "ToolTip": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\Models\\ArticleRepository.cs",
+              "RelativeToolTip": "Food\\Models\\ArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:59:23.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\Data\\Database.cs",
+              "RelativeDocumentMoniker": "Food\\Data\\Database.cs",
+              "ToolTip": "C:\\Users\\malte\\Documents\\Cour\\2eme ann\u00E9e\\B2\\Food\\App_borne_commande\\Food\\Data\\Database.cs",
+              "RelativeToolTip": "Food\\Data\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:39:10.406Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

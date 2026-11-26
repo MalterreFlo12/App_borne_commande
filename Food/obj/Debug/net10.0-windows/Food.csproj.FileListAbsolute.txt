@@ -1,0 +1,17 @@
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\bin\Debug\net10.0-windows\Food.exe
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\bin\Debug\net10.0-windows\Food.deps.json
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\bin\Debug\net10.0-windows\Food.runtimeconfig.json
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\bin\Debug\net10.0-windows\Food.dll
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\bin\Debug\net10.0-windows\Food.pdb
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\Food.Accueil.resources
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\Food.csproj.GenerateResource.cache
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\Food.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\Food.AssemblyInfoInputs.cache
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\Food.AssemblyInfo.cs
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\Food.csproj.CoreCompileInputs.cache
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\Food.dll
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\refint\Food.dll
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\Food.pdb
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\Food.genruntimeconfig.cache
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\ref\Food.dll
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\Food\obj\Debug\net10.0-windows\Food.csproj.Up2Date

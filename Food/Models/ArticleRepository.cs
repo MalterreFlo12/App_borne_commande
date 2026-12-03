@@ -16,7 +16,7 @@ namespace Food.Models
             {
                 conn.Open();
                 const string sql =
-                    "SELECT id_article, nom_article, prix_article, temp_prepa " +
+                    "SELECT id_article, nom_article, prix_article, temp_prepa, img " +
                     "FROM articles ORDER BY nom_article";
 
                 using (var cmd = new MySqlCommand(sql, conn))
@@ -37,7 +37,7 @@ namespace Food.Models
             {
                 conn.Open();
                 const string sql =
-                    "SELECT id_article, nom_article, prix_article, temp_prepa " +
+                    "SELECT id_article, nom_article, prix_article, temp_prepa, img " +
                     "FROM articles WHERE id_article = @id";
 
                 using (var cmd = new MySqlCommand(sql, conn))
@@ -50,15 +50,14 @@ namespace Food.Models
                 }
             }
         }
-
-        // Transforme une ligne SQL en objet Class_Article
         private static Class_Article Mapper(MySqlDataReader reader)
         {
             return new Class_Article(
                 Convert.ToInt32(reader["id_article"]),
                 reader["nom_article"].ToString() ?? "",
-                Convert.ToSingle(reader["prix_article"]),   // marche pour FLOAT et DECIMAL
-                Convert.ToInt32(reader["temp_prepa"])
+                Convert.ToSingle(reader["prix_article"]),
+                Convert.ToInt32(reader["temp_prepa"]),
+                reader["img"] == DBNull.Value ? "" : reader["img"].ToString() ?? ""
             );
         }
     }

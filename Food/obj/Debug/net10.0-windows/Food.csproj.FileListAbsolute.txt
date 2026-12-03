@@ -37,8 +37,9 @@ C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\bin\De
 C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\obj\Debug\net10.0-windows\Food.csproj.Up2Date
 C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\obj\Debug\net10.0-windows\Food.genruntimeconfig.cache
 C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\obj\Debug\net10.0-windows\ref\Food.dll
-C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\obj\Debug\net10.0-windows\Food.View.ArticleCard.resources
 C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\bin\Debug\net10.0-windows\Ressources\burger_double.png
 C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\bin\Debug\net10.0-windows\Ressources\burger_simple.png
 C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\bin\Debug\net10.0-windows\Ressources\panini_poulet.png
 C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\bin\Debug\net10.0-windows\Ressources\wrap_vege.png
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\obj\Debug\net10.0-windows\Food.Views.ArticleCard.resources
+C:\Users\malte\Documents\Cour\2eme année\B2\Food\App_borne_commande\Food\obj\Debug\net10.0-windows\Food.View.Form_Ticket.resources

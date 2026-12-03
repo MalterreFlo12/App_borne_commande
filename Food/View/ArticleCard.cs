@@ -1,10 +1,6 @@
 ﻿using Food.Models;
-using System;
-using System.Collections.Generic;
-using System.Drawing.Printing;
-using System.Text;
 
-namespace Food.View
+namespace Food.Views
 {
     internal class ArticleCard : UserControl
     {
